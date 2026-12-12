@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "linux/**"
+      - "linux/linux-mainline/**"
       - "linux-lts/**"
       - "scripts/update-manifests.py"
       - ".github/workflows/update-manifests.yml"
