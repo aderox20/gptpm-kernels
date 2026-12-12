@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CHANNELS = {
     "linux": ("stable", "linux"),
     "linux-lts": ("lts", "linux-lts"),
+    "linux/linux-mainline": ("mainline", "linux-mainline"),
 }
 VERSION_RE = re.compile(r"^v?(\d+(?:\.\d+)+(?:[-+][0-9A-Za-z.-]+)?)$")
 
